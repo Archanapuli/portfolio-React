@@ -1,0 +1,179 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+}
+
+.portfolio-container {
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #111827;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: #22d3ee;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+
+.hero-section h2 {
+  font-size: 48px;
+  margin-top: 20px;
+}
+
+.hero-section span {
+  color: #22d3ee;
+}
+
+.hero-section p {
+  max-width: 700px;
+  margin: auto;
+  color: #cbd5e1;
+  line-height: 1.8;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+}
+
+.hero-buttons button,
+.project-content button,
+.contact-box button {
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: #22d3ee;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.outline-btn {
+  background: transparent !important;
+  border: 2px solid #22d3ee !important;
+  color: #22d3ee !important;
+}
+
+.section {
+  padding: 80px 50px;
+}
+
+.dark-section {
+  background-color: #111827;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 40px;
+  color: #22d3ee;
+  margin-bottom: 50px;
+}
+
+.about-box {
+  background-color: #1e293b;
+  padding: 40px;
+  border-radius: 20px;
+  line-height: 1.8;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  
+}
+
+.skill-card {
+  background-color: #0f172a;
+  padding: 30px;
+  text-align: center;
+  border-radius: 15px;
+  border: 1px solid #dadfe6;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background-color: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+
+.project-content {
+  padding: 20px;
+}
+
+.tech {
+  color: #22d3ee;
+}
+
+.contact-box {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-box input,
+.contact-box textarea {
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  background-color: #1e293b;
+  color: white;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #334155;
+  color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-section h2 {
+    font-size: 36px;
+  }
+}
+
